@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BONA Macro</string>
+    <string name="accessibility_description">Records supported accessibility click events and replays them when you press Play.</string>
+</resources>
